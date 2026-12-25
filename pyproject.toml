@@ -31,11 +31,6 @@ dev = [
     
     # Security scanning
     "bandit>=1.7.0",
-    "safety>=3.0.0",
-    
-    # Documentation
-    "sphinx>=7.0.0",
-    "sphinx-rtd-theme>=2.0.0",
 ]
 
 [tool.ruff]

@@ -3,7 +3,7 @@ name: Deploy Documentation to GitHub Pages
 on:
   push:
     branches:
-      - maincd
+      - main
     paths:
       - 'docs/**'
       - 'README.md'
